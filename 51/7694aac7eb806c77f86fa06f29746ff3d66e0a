@@ -1,0 +1,32 @@
+README.md
+  s_028933cb41ce01::t_7b53b74ce4bccf 68-93
+test/install-macos.test.mjs
+  s_028933cb41ce01::t_e3152cb3f8af87 1-90
+scripts/install.sh
+  s_028933cb41ce01::t_eb2f53fe466fc1 1-112,114-246
+  s_028933cb41ce01::t_1ad03b4b059578 113
+scripts/build-release.mjs
+  s_028933cb41ce01::t_9a7fcdd4906404 348-418,421,425-426,428-429
+  s_028933cb41ce01::t_2ab3f4a92a8802 84,94
+  s_028933cb41ce01::t_6b61e6e84b0bf0 347
+scripts/uninstall.sh
+  s_028933cb41ce01::t_4aa155bbd6b560 1-110
+package.json
+  s_028933cb41ce01::t_aa0c32a1718138 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "517694aac7eb806c77f86fa06f29746ff3d66e0a",
+  "prompts": {},
+  "sessions": {
+    "s_028933cb41ce01": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "08596f48-b78a-4003-b6bf-f4788d5fb3c6",
+        "model": "default"
+      },
+      "human_author": "xiedong.61 <xiedong.61@jd.com>"
+    }
+  }
+}
